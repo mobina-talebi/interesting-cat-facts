@@ -2,7 +2,11 @@
 
 A simple and responsive cat-themed website built with HTML and CSS.
 
-## About The Project
+## 🌐 Live Demo
+
+[View Live Website](https://mobina-talebi.github.io/interesting-cat-facts/)
+
+##  About The Project
 
 Cat's Lovers Community is a beginner-level front-end practice project developed as part of **The Complete Web Development Bootcamp by App Brewery**.
 
@@ -12,7 +16,7 @@ The main focus of this project was practicing HTML structure, CSS styling, layou
 
 This is an educational practice project, so the implementation is intentionally simple and does not include JavaScript.
 
-## Features
+##  Features
 
 - Hero section with an introduction to the website.
 - 12 interesting facts about cats.
@@ -22,7 +26,7 @@ This is an educational practice project, so the implementation is intentionally 
 - Responsive layout for smaller screens.
 - Contact and footer section.
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
@@ -31,10 +35,10 @@ This is an educational practice project, so the implementation is intentionally 
 - Media Queries
 - Google Fonts
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
-cats-lovers-community/
+interesting-cat-facts/
 │
 ├── index.html
 ├── css/
@@ -44,7 +48,7 @@ cats-lovers-community/
 └── README.md
 ```
 
-## What I Learned
+##  What I Learned
 
 Through this project, I practiced:
 
@@ -55,7 +59,7 @@ Through this project, I practiced:
 - Creating hover effects and transitions.
 - Implementing basic responsive layouts with media queries.
 
-## Author
+##  Author
 
 **Mobina Talebi**
 
